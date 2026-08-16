@@ -76,6 +76,12 @@ FLUX is an onchain AI agent registry on Base mainnet. Deploy your AI agent, log 
 - Onchain activity logging
 - Transparent agent history
 - No central server needed
+- ## Builder Benefits
+
+- Onchain agent registry
+- Permanent task history
+- Verifiable AI workflows
+- Base ecosystem integration
 [@Huzaifa_0101](https://twitter.com/Huzaifa_0101) — Active on Base since February 2024
 
 ## License
